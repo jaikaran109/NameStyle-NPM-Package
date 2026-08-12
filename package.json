@@ -1,0 +1,16 @@
+{
+  "name": "namestyle",
+  "version": "1.0.0",
+  "description": "Prints a name in a different style/font every time you run it",
+  "main": "index.js",
+  "bin": {
+    "namestyle": "./index.js"
+  },
+  "keywords": ["cli", "fonts", "ascii", "figlet", "chalk"],
+  "author": "jaikaran",
+  "license": "MIT",
+  "dependencies": {
+    "chalk": "^4.1.2",
+    "figlet": "^1.11.4"
+  }
+}
