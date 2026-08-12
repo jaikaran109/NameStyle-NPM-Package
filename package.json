@@ -6,6 +6,10 @@
   "bin": {
     "namestyle": "./index.js"
   },
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/jaikaran109/NameStyle-NPM-Package.git"
+  },
   "keywords": ["cli", "fonts", "ascii", "figlet", "chalk"],
   "author": "jaikaran",
   "license": "MIT",
